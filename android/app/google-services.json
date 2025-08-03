@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "113283636228",
+    "project_id": "taxirecorridosapp-404ee",
+    "storage_bucket": "taxirecorridosapp-404ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113283636228:android:14bf04ef9b44e9ae95e951",
+        "android_client_info": {
+          "package_name": "com.taxi_recorridos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSiNbFy-0rrARxm76M8DmUalwrS937NEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
